@@ -1,0 +1,14 @@
+# 3ds Max 自动生成的备份/临时文件
+*.max.bak
+*.max.old
+*.max.$$$
+*.tmp
+
+# 3ds Max 缓存/用户设置文件夹
+Autodesk/
+3ds Max/
+*.ini
+
+# 系统无关文件
+Thumbs.db
+.DS_Store
